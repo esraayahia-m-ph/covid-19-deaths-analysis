@@ -59,7 +59,7 @@ These are **reported** deaths, not necessarily all deaths. Countries test, recor
 - [Our World in Data: COVID-19 Deaths](https://ourworldindata.org/covid-deaths) (data source)
 - [My chart on Our World in Data](https://ourworldindata.org/grapher/covid?time=2022-01-01..2022-12-31&country=EGY%7EKEN%7EZAF%7ESDN&metric=deaths&interval=avg_7d&relative=relative) (daily, 7-day average)
 - [Original daily data](Data/covid.csv) (four countries, 1 January to 31 December 2022)
-- [Original weekly data](Data/weekly.csv) (used for the weekly comparison)
+- [Original weekly data](weekly-covid-deaths-per-million-people.csv) (used for the weekly comparison)
 - [My Excel file](Analysis%20covid%2019.xlsx) (prepared data, cleaning log, analysis and charts)
 
 *Source: World Health Organization data, from Our World in Data.*
